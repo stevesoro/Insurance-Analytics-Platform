@@ -27,6 +27,22 @@ This project simulates a real-world assignment in which a newly hired Data Engin
 
 ---
 
+## Methodology
+
+In our approach, each module answers one question:
+
+Module        Question
+Ingestion     How do we acquire the data?
+Profiling     What does the data look like?
+Validation    Can we trust the data?
+Bronze        How do we preserve the raw truth?
+Silver        How do we clean and standardize it?
+Gold          How do we make it useful for analytics?
+PostgreSQL    How do we store it for efficient querying?
+Power BI      How do we communicate insights?
+
+---
+
 ## Architecture
 
                  Kaggle
